@@ -1,3 +1,8 @@
+## Lightweight and straightforward mcp server for mail access
+## For people who are too lazy to read official docs
+## Currently made for codex and gmail for personalized use
+
+
 # Gmail MCP Server
 
 A basic [Model Context Protocol](https://modelcontextprotocol.io) server that exposes Gmail via the Gmail API.
